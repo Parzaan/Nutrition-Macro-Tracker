@@ -1,0 +1,14 @@
+# Binaries
+bin/*.o
+bin/macro_tracker
+bin/macro_tracker.exe
+
+# VS Code / IDE
+.vscode/
+.idea/
+*.swp
+*.o
+
+# Data (Optional: maybe keeps samples but ignore personal data)
+# data/profile.txt
+# data/logs.txt
